@@ -1,20 +1,20 @@
 {
-  "name": "libigl",
-  "package": "libigl",
-  "version": "1.0.0",
-  "title": "مكتبة libigl — مكتبة igl للغة APL للغة APL",
-  "description": "مكتبة igl للغة APL. كلمات عربية للغة APL تلف حزمة igl.",
-  "entry": "libigl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "libigl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "libigl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-libigl"
+ "name": "libigl",
+ "package": "libigl",
+ "version": "1.0.0",
+ "title": "مكتبة libigl للغة APL",
+ "description": "مكتبة igl للغة APL. كلمات عربية للغة APL تلف حزمة igl.",
+ "entry": "libigl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "libigl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "libigl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-libigl"
 }
